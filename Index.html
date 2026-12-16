@@ -99,5 +99,79 @@
     <img src="Photo.jpg" height="100">
     <!-- We use <img></img> tag to add alternative text -->
     <img src="Photo.jpg" alt="Picture">
+
+    <script>
+        // Declaring and initialising variables
+
+        let studentName = prompt ("Enter your name:");
+        let age = prompt ("Enter your age:");
+        let marks = 82;
+        const schoolName = "IBA IPHSS GHOTKIs";
+
+        // Displaying variables
+        document.write("<br>" + "Student Name: " + studentName + "<br>");
+        document.write("Age: " + age + "<br>");
+        document.write("Marks: " + marks + "<br>");
+        document.write("School Name: " + schoolName);
+        // 1. Implicit Typecasting
+        let a = 10;
+        let b = "5";
+
+        let result1 = a + b;
+
+        document.write("Implicit Typecasting");
+        document.write("10 + '5' = " + result1 + "<br>");
+        document.write("Data type: " + typeof result1 + "<br>");
+
+        // 2. Explicit Typecasting
+        let x = "20";
+        let y = Number(x);
+
+        document.write("Explicit Typecasting");
+        document.write("'20' converted to number = " + y + "<br>");
+        document.write("Data type: " + typeof y);
+        // Using Arthimatic Operators
+        let z = 20; 
+        let u = 10;
+
+        document.write("Addition: " + (z + u) + "<br>");
+        document.write("Subtraction: " + (z - u) + "<br>");
+        document.write("Multiplication: " + (z * u) + "<br>");
+        document.write("Division: " + (z / u) + "<br>");
+                // a. Assignment Operator (=)
+        let p = 20;
+
+        document.write("Assignment (=): " + p + "<br>");
+
+        // b. Compound Assignment Operators
+
+        let o = 20;
+
+        o += 5;
+        document.write("Addition (+=): " + o + "<br>");
+
+        o -= 5;
+        document.write("Subtraction (-=): " + o + "<br>");
+
+        o *= 2;
+        document.write("Multiplication (*=): " + o + "<br>");
+
+        o /= 2;
+        document.write("Division (/=): " + o + "<br>");
+
+        o %= 5;
+        document.write("Modulus (%=): " + o + "<br>");
+         // Increment operator ++ Increases the value by 1
+        document.write("Original Value: " + n + "<br>");
+        let n = 10
+
+        n++;
+        document.write("After Increment (++): " + n + "<br>");
+
+        // Decrement operator -- Decreases the value by 1
+        n--;
+        document.write("After Decrement (--): " + n + "<br>");
+    </script>
+
 </body>
 </html>
